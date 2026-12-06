@@ -1,6 +1,6 @@
 # Jaitabar Aktumar — personal website
 
-Three-language (Kazakh, Russian, English) personal website for Software Engineering TSIS #01.
+Five-language (Kazakh, Russian, English, Spanish, Turkish) personal website for Software Engineering TSIS #01.
 Black and red editorial design, smooth scrolling and purposeful animation. Pure static HTML, CSS and JavaScript, so it runs on free InfinityFree hosting with no build step.
 
 ## Structure
@@ -10,7 +10,7 @@ index.html              single page: hero, about, education, subjects, projects,
 assets/css/style.css    all styles (mobile-first breakpoints at 960px and 640px)
 assets/css/fonts.css    self-hosted @font-face rules
 assets/js/config.js     GitHub URL, email, repository names (the only file to edit for links)
-assets/js/translations.js   ALL visible text in kk / ru / en (content is separate from markup)
+assets/js/translations.js   ALL visible text in kk / ru / en / es / tr (content is separate from markup)
 assets/js/main.js       language switching, scroll animation, navigation, form validation
 assets/js/particles.js  hero canvas background
 assets/vendor/          GSAP, ScrollTrigger, Lenis (local copies)
@@ -26,13 +26,13 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-Add `?lang=kk`, `?lang=ru` or `?lang=en` to force a language.
+Add `?lang=kk`, `?lang=ru`, `?lang=en`, `?lang=es` or `?lang=tr` to force a language.
 
 ## Before publishing
 
 1. Open `assets/js/config.js` and set `github` and `email`.
 2. Put the portrait at `assets/img/aktumar.jpg` (portrait orientation 4:5, at least 800x1000 px, under 400 KB). Without it a monogram is shown.
-3. Re-read all three languages in `assets/js/translations.js` and make sure every statement is true.
+3. Re-read all five languages in `assets/js/translations.js` and make sure every statement is true.
 
 ## Deploy (InfinityFree)
 
@@ -42,7 +42,7 @@ Add `?lang=kk`, `?lang=ru` or `?lang=en` to force a language.
 
 ## How language switching works
 
-Each translatable element has a `data-i18n="key"` attribute. `main.js` replaces its text from `translations.js`, sets `<html lang>`, the page title and the meta description, and stores the choice in `localStorage`. The default is the browser language (kk, ru or en), otherwise English.
+Each translatable element has a `data-i18n="key"` attribute. `main.js` replaces its text from `translations.js`, sets `<html lang>`, the page title and the meta description, and stores the choice in `localStorage`. The default is the browser language (kk, ru, en, es or tr), otherwise English.
 
 ## Privacy and security notes
 
