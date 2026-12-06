@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="kk" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жайтабар Ақтұмар — Ақпараттық жүйелер студенті, KBTU</title>
+  <meta name="description" content="Жайтабар Ақтұмардың жеке сайты: білімі, пәндері, жобалары, қызығушылықтары және болашақ жоспарлары.">
+  <meta name="theme-color" content="#090909">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jaitabar Aktumar">
+  <meta property="og:description" content="Information Systems student, KBTU, Almaty.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="#hero" aria-label="Aktumar Jaitabar">AJ<span>.</span></a>
+
+    <nav class="nav" id="nav" aria-label="Main navigation" data-i18n-attr="aria-label:a11y.nav">
+      <ul>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#life" data-i18n="nav.life">Life</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="Choose language" data-i18n-attr="aria-label:a11y.lang">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Open menu" data-i18n-attr="aria-label:a11y.menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" id="particles" aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <p class="eyebrow" data-i18n="hero.eyebrow" data-hero-fade>Information Systems · KBTU · Almaty</p>
+        <h1 class="hero__title">
+          <span class="line" data-split data-i18n="hero.first">Jaitabar</span>
+          <span class="line line--red" data-split data-i18n="hero.last">Aktumar</span>
+        </h1>
+        <p class="hero__role" data-i18n="hero.role" data-hero-fade></p>
+        <div class="hero__cta" data-hero-fade>
+          <a class="btn btn--solid magnetic" href="#projects"><span data-i18n="hero.cta1">View projects</span></a>
+          <a class="btn btn--ghost magnetic" href="#contact"><span data-i18n="hero.cta2">Get in touch</span></a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span data-i18n="hero.scroll">Scroll down</span><i></i></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Python</span><span>FastAPI</span><span>Docker</span><span>SQL</span><span>HTML / CSS / JS</span><span>Java</span><span>Machine Learning</span><span>MLflow</span><span>Streamlit</span><span>Git</span>
+        <span>Python</span><span>FastAPI</span><span>Docker</span><span>SQL</span><span>HTML / CSS / JS</span><span>Java</span><span>Machine Learning</span><span>MLflow</span><span>Streamlit</span><span>Git</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <figure class="portrait" data-reveal>
+          <div class="portrait__frame">
+            <img src="assets/img/aktumar.jpg" alt="Portrait of Jaitabar Aktumar" data-i18n-attr="alt:about.photoAlt" width="800" height="1000" loading="lazy" onerror="this.parentNode.classList.add('portrait__frame--empty');this.remove();">
+            <span class="portrait__mono" aria-hidden="true">AJ</span>
+          </div>
+        </figure>
+        <div class="about__text">
+          <p class="label" data-i18n="about.label" data-reveal>01 / About</p>
+          <h2 id="about-title" class="title" data-i18n="about.title" data-reveal>About me</h2>
+          <p class="lead" data-i18n="about.p1" data-reveal></p>
+          <p data-i18n="about.p2" data-reveal></p>
+          <dl class="facts" data-reveal>
+            <div><dt data-i18n="facts.cityK">City</dt><dd data-i18n="facts.cityV"></dd></div>
+            <div><dt data-i18n="facts.studyK">Studying</dt><dd data-i18n="facts.studyV"></dd></div>
+            <div><dt data-i18n="facts.achK">Achievement</dt><dd data-i18n="facts.achV"></dd></div>
+            <div><dt data-i18n="facts.langK">Languages</dt><dd data-i18n="facts.langV"></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <p class="label" data-i18n="edu.label" data-reveal>02 / Education</p>
+        <h2 id="edu-title" class="title" data-i18n="edu.title" data-reveal>Education</h2>
+        <ol class="timeline">
+          <li data-reveal>
+            <span class="timeline__date" data-i18n="edu.kbtuDate"></span>
+            <h3 data-i18n="edu.kbtuName"></h3>
+            <p data-i18n="edu.kbtuText"></p>
+          </li>
+          <li data-reveal>
+            <span class="timeline__date" data-i18n="edu.schoolDate"></span>
+            <h3 data-i18n="edu.schoolName"></h3>
+            <p data-i18n="edu.schoolText"></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SUBJECTS -->
+    <section class="section" id="subjects" aria-labelledby="sub-title">
+      <div class="wrap">
+        <p class="label" data-i18n="sub.label" data-reveal>03 / Subjects</p>
+        <h2 id="sub-title" class="title" data-i18n="sub.title" data-reveal>Completed subjects</h2>
+        <p class="intro" data-i18n="sub.intro" data-reveal></p>
+        <ul class="cards">
+          <li class="card" data-reveal><span class="card__n">01</span><h3 data-i18n="sub.ml.t"></h3><p data-i18n="sub.ml.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">02</span><h3 data-i18n="sub.db.t"></h3><p data-i18n="sub.db.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">03</span><h3 data-i18n="sub.web.t"></h3><p data-i18n="sub.web.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">04</span><h3 data-i18n="sub.java.t"></h3><p data-i18n="sub.java.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">05</span><h3 data-i18n="sub.net.t"></h3><p data-i18n="sub.net.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">06</span><h3 data-i18n="sub.cyber.t"></h3><p data-i18n="sub.cyber.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">07</span><h3 data-i18n="sub.bis.t"></h3><p data-i18n="sub.bis.d"></p></li>
+          <li class="card" data-reveal><span class="card__n">08</span><h3 data-i18n="sub.es.t"></h3><p data-i18n="sub.es.d"></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="wrap">
+        <p class="label" data-i18n="proj.label" data-reveal>04 / Projects</p>
+        <h2 id="proj-title" class="title" data-i18n="proj.title" data-reveal>Projects</h2>
+        <p class="intro" data-i18n="proj.intro" data-reveal></p>
+        <ul class="projects">
+          <li data-reveal><a class="proj" data-repo="mlfd" href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <span class="proj__n">01</span>
+            <span class="proj__main"><strong>ml-fastapi-docker</strong><em data-i18n="proj.mlfd"></em></span>
+            <span class="proj__tags">Python · FastAPI · Docker · MLflow</span>
+            <span class="proj__arrow" aria-hidden="true">↗</span>
+            <span class="sr-only" data-i18n="proj.open"></span>
+          </a></li>
+          <li data-reveal><a class="proj" data-repo="bpp" href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <span class="proj__n">02</span>
+            <span class="proj__main"><strong>batch-prediction-pipeline</strong><em data-i18n="proj.bpp"></em></span>
+            <span class="proj__tags">Python</span>
+            <span class="proj__arrow" aria-hidden="true">↗</span>
+            <span class="sr-only" data-i18n="proj.open"></span>
+          </a></li>
+          <li data-reveal><a class="proj" data-repo="web" href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <span class="proj__n">03</span>
+            <span class="proj__main"><strong>Web-Dev</strong><em data-i18n="proj.web"></em></span>
+            <span class="proj__tags">HTML · CSS</span>
+            <span class="proj__arrow" aria-hidden="true">↗</span>
+            <span class="sr-only" data-i18n="proj.open"></span>
+          </a></li>
+          <li data-reveal><a class="proj" data-repo="db" href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <span class="proj__n">04</span>
+            <span class="proj__main"><strong>DB</strong><em data-i18n="proj.db"></em></span>
+            <span class="proj__tags">SQL</span>
+            <span class="proj__arrow" aria-hidden="true">↗</span>
+            <span class="sr-only" data-i18n="proj.open"></span>
+          </a></li>
+        </ul>
+        <p class="more" data-reveal><a class="link" id="all-repos" href="https://github.com" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.all">All repositories on GitHub</span> ↗</a></p>
+      </div>
+    </section>
+
+    <!-- LIFE -->
+    <section class="section life" id="life" aria-labelledby="life-title">
+      <div class="wrap">
+        <p class="label" data-i18n="life.label" data-reveal>05 / Life</p>
+        <h2 id="life-title" class="title" data-i18n="life.title" data-reveal>Beyond code</h2>
+        <div class="life__grid">
+          <article class="life__card life__card--big" data-reveal>
+            <div class="balls" aria-hidden="true">
+              <span class="ball ball--black"><b>8</b></span>
+              <span class="ball ball--red"><b>3</b></span>
+              <span class="ball ball--white"></span>
+            </div>
+            <h3 data-i18n="life.billiardsT"></h3>
+            <p data-i18n="life.billiardsD"></p>
+          </article>
+          <article class="life__card" data-reveal>
+            <h3 data-i18n="life.booksT"></h3>
+            <p data-i18n="life.booksD"></p>
+          </article>
+          <article class="life__card" data-reveal>
+            <h3 data-i18n="life.seriesT"></h3>
+            <p data-i18n="life.seriesD"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section plans" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <p class="label" data-i18n="plans.label" data-reveal>06 / Plans</p>
+        <h2 id="plans-title" class="title" data-i18n="plans.title" data-reveal>Plans for the future</h2>
+        <p class="big" data-i18n="plans.p1" data-reveal></p>
+        <p class="big big--dim" data-i18n="plans.p2" data-reveal></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div>
+          <p class="label" data-i18n="contact.label" data-reveal>07 / Contact</p>
+          <h2 id="contact-title" class="title" data-i18n="contact.title" data-reveal>Get in touch</h2>
+          <p class="intro" data-i18n="contact.intro" data-reveal></p>
+          <p class="links" data-reveal>
+            <a class="link" id="gh-link" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="link" id="mail-link" href="mailto:">Email ↗</a>
+          </p>
+        </div>
+        <form class="form" id="contact-form" novalidate data-reveal>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="e-name">
+            <p class="err" id="e-name" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email">
+            <p class="err" id="e-email" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.message">Message</label>
+            <textarea id="f-msg" name="message" rows="5" required minlength="10" aria-describedby="e-msg"></textarea>
+            <p class="err" id="e-msg" role="alert"></p>
+          </div>
+          <button class="btn btn--solid magnetic" type="submit"><span data-i18n="form.send">Send</span></button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="wrap">
+        <aside class="privacy" data-reveal>
+          <h3 data-i18n="privacy.title">Privacy</h3>
+          <p data-i18n="privacy.text"></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p data-i18n="footer.rights">© 2026 Jaitabar Aktumar</p>
+      <p class="footer__built" data-i18n="footer.built"></p>
+      <a class="toplink" href="#top" aria-label="Back to top" data-i18n-attr="aria-label:a11y.top">↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
