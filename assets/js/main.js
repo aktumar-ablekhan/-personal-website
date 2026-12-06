@@ -25,8 +25,7 @@
       var s = localStorage.getItem('lang');
       if (s && I18N[s]) return s;
     } catch (e) { /* storage may be blocked */ }
-    var n = (navigator.language || 'en').slice(0, 2).toLowerCase();
-    return I18N[n] ? n : 'en';
+    return 'kk';
   }
 
   function splitChars(el) {
