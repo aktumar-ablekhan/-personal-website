@@ -24,7 +24,9 @@
 - Language detection order: `?lang=` param → valid localStorage choice → fallback "kk". `navigator.language` browser detection removed; first-time visitors see Kazakh.
 - es/tr blocks added after `en` with exactly 99 keys matching English (verified programmatically); README documents all five languages incl. `?lang=`.
 - Fixed Spanish grammar: "de la drama" → "del drama".
-- Full code review (report-only, no files changed) found these top issues, not yet fixed: og:image/twitter:image point to `https://bolt.new/static/og_default.png` (third-party placeholder); burger menu doesn't manage focus/trap; form success message shown unconditionally before mailto navigation and `form.fail` is dead translated key; no `maxlength` on contact inputs; static HTML `lang="kk"` but pre-JS content is English; input focus reduced to 1px underline (style.css:226); `.card:hover .card__n` contrast ~3.2:1 (should use `--red-soft`); first Plans line missing `data-reveal`; lenis.min.js references missing sourcemap; personal email in plain HTML (accepted trade-off).
+- Full code review (report-only) findings — remaining unfixed: og:image/twitter:image point to `https://bolt.new/static/og_default.png` (third-party placeholder); form success message shown unconditionally before mailto navigation and `form.fail` is dead translated key; no `maxlength` on contact inputs; static HTML `lang="kk"` but pre-JS content is English; input focus reduced to 1px underline (style.css:226); `.card:hover .card__n` contrast ~3.2:1 (should use `--red-soft`); first Plans line missing `data-reveal`; lenis.min.js references missing sourcemap; personal email in plain HTML (accepted trade-off).
+- Review finding "burger menu doesn't manage focus/trap" — **partially resolved**: `openMenu()` now focuses first nav link via `setTimeout(..., 60)` because the nav's `visibility .35s` transition hides links at transition-start (immediate `.focus()` fails); `closeMenu()` still returns focus to burger. Full focus trap still not implemented.
+- Logo link a11y fixed: `aria-label="AJ. Aktumar Jaitabar"` (starts with visible text "AJ.") per WCAG 2.5.3 Label in Name.
 - Verified clean in review: no XSS vectors (no innerHTML/eval; textContent/setAttribute only), no third-party requests, no secrets, all assets relative (HTTPS-ready), semantic landmarks, single h1, skip link, alt text, `role="alert"` form errors, `rel="noopener noreferrer"`, body/muted text contrast passes AA, localStorage holds only language choice, no phone/address/grades published.
 
 ## Open questions & assumptions
@@ -32,4 +34,4 @@
 - Assumption: asset references in `index.html` are fully Vite-compatible (vendor paths, case sensitivity) — not verified in detail.
 - Not user-confirmed: private-window preview shows Kazakh default; es/tr rendering live (`?lang=es`/`?lang=tr`).
 - Unreviewed translation spots: es "práctica de conversación"; tr "2024 — halen" vs "devam ediyor"; tr "Kazakistan-British" spelling; feminine Spanish forms.
-- Whether to act on review findings 1–4 (priority) awaits user decision.
+- Whether to act on remaining review findings (og:image placeholder, form success/fail handling, input maxlength, pre-JS `lang`, focus underline contrast, card hover contrast, Plans `data-reveal`, lenis sourcemap) awaits user decision.

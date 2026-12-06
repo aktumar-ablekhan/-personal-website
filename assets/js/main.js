@@ -216,7 +216,7 @@
     if (main) main.setAttribute('inert', '');
     if (foot) foot.setAttribute('inert', '');
     var first = $('nav a');
-    if (first) first.focus();
+    if (first) setTimeout(function () { first.focus(); }, 60);
   }
   function closeMenu() {
     if (!nav || !nav.classList.contains('open')) return;
