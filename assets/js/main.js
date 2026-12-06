@@ -212,12 +212,21 @@
     nav.classList.add('open'); burger.setAttribute('aria-expanded', 'true');
     burger.setAttribute('aria-label', t('a11y.menuClose'));
     if (lenis) lenis.stop(); else document.body.style.overflow = 'hidden';
+    var main = $('main'), foot = $('footer');
+    if (main) main.setAttribute('inert', '');
+    if (foot) foot.setAttribute('inert', '');
+    var first = $('nav a');
+    if (first) first.focus();
   }
   function closeMenu() {
     if (!nav || !nav.classList.contains('open')) return;
     nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false');
     burger.setAttribute('aria-label', t('a11y.menu'));
     if (lenis) lenis.start(); else document.body.style.overflow = '';
+    var main = $('main'), foot = $('footer');
+    if (main) main.removeAttribute('inert');
+    if (foot) foot.removeAttribute('inert');
+    burger.focus();
   }
   function initNav() {
     burger = $('#burger'); nav = $('#nav');
